@@ -1,0 +1,120 @@
+# Entrada do estudo — pipeline APA 7
+# Preencha este arquivo e execute: python3 scripts/run_pipeline.py
+
+idioma: pt-BR
+estilo_citacao: APA-7
+versao_rascunho: "2026-12-01"
+slug: notificacao_aconselhamento_doadores
+
+metadados:
+  titulo_provisorio: >-
+    Notificação de resultados infecciosos e aconselhamento do doador de sangue:
+    o que a evidência permite à enfermagem em hemoterapia
+  autores:
+    - nome: Antonio Augusto Dornelas de Andrade
+      orcid: "https://orcid.org/0009-0001-3556-483X"
+      afiliacao: Pesquisador independente
+      email: antonioandradepy@gmail.com
+      correspondente: true
+  financiamento: >-
+    Esta revisão não recebeu financiamento externo específico.
+  conflitos_interesse: >-
+    O autor declara não haver conflitos de interesse.
+  etica:
+    envolvidos_humanos_animais: false
+    declaracao: >-
+      Trata-se de revisão narrativa de literatura publicada.
+      Não houve coleta de dados primários com participantes humanos ou animais;
+      portanto, não se aplica aprovação por comitê de ética em pesquisa.
+      Os estudos citados permaneceram responsáveis por seus próprios pareceres.
+  revista_alvo: Vox Sanguinis
+
+estudo:
+  objetivo: >-
+    Sintetizar o que estudos com DOI validado permitem afirmar sobre a notificação
+    de resultados de triagem para infecções transmissíveis pela transfusão, o
+    retorno e o encaminhamento do doador, a reentrada após resultado falso-positivo
+    e o efeito da comunicação, e delimitar o que disso pode orientar o ato de
+    aconselhamento em serviço de hemoterapia.
+  hipoteses:
+    - >-
+      H1 (direcional, síntese): a proporção de doadores que comparecem depois da
+      notificação varia com o denominador (todos os reagentes, os contatados, os
+      repetidamente reagentes) e com a qualidade do cadastro, de modo que uma
+      taxa única de “adesão ao aconselhamento” mistura falha de contato e recusa.
+    - >-
+      H2 (direcional, síntese): informar a possibilidade de reentrada e a clareza
+      do recado modificam atitude e percepção da comunicação, sem apagar o
+      sofrimento associado ao resultado falso-positivo; uma segunda reação
+      falso-positiva depende da plataforma e do fato de o doador ser novo.
+    - >-
+      H3 (conceitual): o aconselhamento é o momento em que se distingue triagem
+      reagente, infecção confirmada e falso-positivo, e em que se verifica o
+      encaminhamento. O corpus descreve esse ato e quase não nomeia a profissão
+      de quem o executa.
+  tipo_estudo: Revisão narrativa da literatura (síntese qualitativa de evidências)
+  amostra: >-
+    Corpus de 18 artigos de periódico com DOI validado via CrossRef, publicados
+    entre 2013 e 2026, cobrindo auditorias de notificação na Índia e no México,
+    estigma após notificação de HIV em hemocentros brasileiros, estudos canadenses,
+    neerlandeses e dinamarqueses de falso-positivo e reentrada, não revelação de
+    risco na triagem pré-doação em Hong Kong, interpretação de teste em população
+    de baixa prevalência, algoritmos de sífilis e uma pesquisa de notificação de
+    risco de variante da doença de Creutzfeldt-Jakob.
+  instrumentos:
+    - Protocolo de curadoria narrativa e validação de DOIs na API CrossRef
+    - Extração de estimativas tal como publicadas nos resumos recuperados na Europe PMC ou no PubMed
+    - Checklist de coerência metodológica e de correspondência citação–referência
+  procedimentos: >-
+    (1) definição da pergunta e das hipóteses de síntese; (2) seleção e validação
+    de DOIs; (3) leitura dos resumos e síntese por eixos (retorno à notificação,
+    encaminhamento, falso-positivo e reentrada, comunicação e estigma, leitura do
+    resultado em baixa prevalência); (4) verificação de citações e formatação APA 7;
+    (5) checagem heurística de originalidade.
+  analises: >-
+    Síntese narrativa por eixos, sem meta-análise própria e sem taxa de resposta
+    ponderada entre serviços. Razões, médias e proporções são reproduzidas apenas
+    quando explicitadas nos resumos recuperados. Não se imputaram valores ausentes,
+    não se recalcularam intervalos de confiança e não se completou o único relato
+    cujo resumo não foi recuperado (comunicação curta sobre algoritmo reverso de
+    sífilis em doadores brasileiros): desse relato usa-se apenas a afirmação do título.
+  principais_achados_resumidos:
+    - >-
+      O comparecimento após notificação muda de ordem de grandeza conforme o
+      denominador e o sucesso do contato telefônico ou postal.
+    - >-
+      Entre quem comparece, encaminhamento e tratamento são etapas com perda própria.
+    - >-
+      Aviso de reentrada melhora atitude e percepção da comunicação, sem diferença
+      significativa no sofrimento. Segunda reação falso-positiva é mais comum na
+      mesma plataforma e em doadores novos.
+    - >-
+      Em hemocentros brasileiros, doadores com HIV atribuíram alta importância ao
+      aconselhamento para procurar cuidado e, em maioria, relataram estigma moderado.
+    - >-
+      Os resumos quase não identificam a categoria profissional de quem notifica.
+      O que descrevem é um ato de informação, sigilo e encaminhamento.
+  bibliografia_inicial:
+    - "10.1111/trf.18441"
+    - "10.1111/trf.13106"
+    - "10.1111/trf.13381"
+    - "10.1155/2014/412105"
+    - "10.1016/j.transci.2013.05.005"
+    - "10.4103/0973-6247.150941"
+    - "10.1111/vox.12143"
+    - "10.1111/vox.12644"
+    - "10.1111/tme.12095"
+    - "10.1186/s12913-022-08103-1"
+    - "10.1016/j.transci.2023.103650"
+    - "10.1111/tme.12891"
+    - "10.1016/j.tracli.2022.04.003"
+    - "10.4103/ajts.ajts_75_19"
+    - "10.1016/j.bjid.2024.104480"
+    - "10.1111/vox.70115"
+    - "10.4103/ajts.ajts_174_24"
+    - "10.1111/vox.70191"
+
+limites_verificacao:
+  similaridade_max_percent: 15
+  exigir_doi_quando_disponivel: true
+  exigir_etica_se_humanos: true

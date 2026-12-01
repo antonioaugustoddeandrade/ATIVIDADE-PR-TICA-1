@@ -1,0 +1,145 @@
+{
+  "plagio": {
+    "similarity_percent": 1.58,
+    "threshold_percent": 15.0,
+    "flag_human_review": false,
+    "method": "heuristic-local (não é Turnitin/iThenticate)",
+    "components": {
+      "boilerplate_score": 0.0,
+      "repeat_score": 1.2,
+      "short_paragraph_score": 7.35
+    },
+    "ok": true,
+    "note": "Para submissão formal, rodar verificação comercial de similaridade."
+  },
+  "citacoes_vs_referencias": {
+    "citations_in_text": [
+      "baião2014",
+      "bansal2024",
+      "beckman2025",
+      "buccheri2024",
+      "charlton2025",
+      "chaurasia2014",
+      "delage2014",
+      "dubey2025",
+      "grégoire2018",
+      "kaur2013",
+      "kotwal2015",
+      "lópezbalderas2023",
+      "müller2026",
+      "reynolds2023",
+      "sangthang2022",
+      "serranodelgado2022",
+      "vo2016",
+      "wong2015"
+    ],
+    "citations_resolved": [
+      "baião2014",
+      "bansal2024",
+      "beckman2025",
+      "buccheri2024",
+      "charlton2025",
+      "chaurasia2014",
+      "delage2014",
+      "dubey2025",
+      "grégoire2018",
+      "kaur2013",
+      "kotwal2015",
+      "lópezbalderas2023",
+      "müller2026",
+      "reynolds2023",
+      "sangthang2022",
+      "serranodelgado2022",
+      "vo2016",
+      "wong2015"
+    ],
+    "missing_in_reference_list": [],
+    "unused_in_text": [],
+    "ok": true
+  },
+  "dois": {
+    "total": 18,
+    "located": 18,
+    "invalid_or_unlocated": [],
+    "without_doi": [],
+    "ok": true
+  },
+  "formatacao_apa": {
+    "issues": [],
+    "recommendations": [],
+    "ok": true
+  },
+  "coerencia_metodologica": {
+    "items": [
+      {
+        "item": "tipo_estudo_definido",
+        "ok": true,
+        "detail": "Revisão narrativa da literatura (síntese qualitativa de evidências)"
+      },
+      {
+        "item": "objetivo_definido",
+        "ok": true,
+        "detail": "objetivo presente"
+      },
+      {
+        "item": "amostra_ou_corpus",
+        "ok": true,
+        "detail": "Corpus de 18 artigos de periódico com DOI validado via CrossRef, publicados entre 2013 e 2026, cobrindo auditorias de notificação na Índia e no México, estigma "
+      },
+      {
+        "item": "instrumentos",
+        "ok": true,
+        "detail": "3 itens"
+      },
+      {
+        "item": "procedimentos",
+        "ok": true,
+        "detail": "procedimentos descritos"
+      },
+      {
+        "item": "analises",
+        "ok": true,
+        "detail": "estratégia analítica descrita"
+      },
+      {
+        "item": "etica_declaracao_revisao",
+        "ok": true,
+        "detail": "Trata-se de revisão narrativa de literatura publicada. Não houve coleta de dados primários com participantes humanos ou animais; portanto, não se aplica aprovação por comitê de ética em pesquisa. Os estudos citados permaneceram responsáveis por seus próprios pareceres."
+      }
+    ],
+    "ok": true
+  },
+  "export_ready": true,
+  "summary": {
+    "similaridade_percent": 1.58,
+    "citacoes_faltantes": [],
+    "referencias_nao_citadas": [],
+    "referencias_sem_doi_ou_invalidas": [],
+    "erros_formatacao_apa": []
+  },
+  "orcid": {
+    "orcid": "0009-0001-3556-483X",
+    "ok": true,
+    "display_name": "ANTONIO AUGUSTO DORNELAS DE ANDRADE",
+    "url": "https://orcid.org/0009-0001-3556-483X"
+  },
+  "incoerencias_metadados": [
+    {
+      "doi": "10.4103/0973-6247.150941",
+      "note": "CrossRef lista Doda como primeiro autor e página 18. PubMed PMID 25722567 e Europe PMC trazem Kotwal como primeiro autor e páginas 18-22. A referência segue o PubMed."
+    },
+    {
+      "doi": "10.1186/s12913-022-08103-1",
+      "note": "CrossRef não informou página. PubMed PMID 35689219 registra e-location 761."
+    }
+  ],
+  "run": {
+    "generated_at": "2026-12-01T12:25:10.020537+00:00",
+    "input": "data/estudo_input.yaml",
+    "idioma": "pt-BR",
+    "estilo": "APA-7",
+    "titulo": "Notificação de resultados infecciosos e aconselhamento do doador de sangue: o que a evidência permite à enfermagem em hemoterapia",
+    "slug": "notificacao_aconselhamento_doadores",
+    "versao": "2026-12-01"
+  }
+}
